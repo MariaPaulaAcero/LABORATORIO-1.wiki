@@ -1,0 +1,1 @@
+[Diagrama](https://imgur.com/tYdoRWr)
